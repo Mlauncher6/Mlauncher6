@@ -1,113 +1,91 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:320D18,100:8B142B&height=220&section=header&text=MLAUNCHER&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=SECURITY%20%7C%20ENGINEERING%20%7C%20INNOVATION&descAlignY=60&descSize=16" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=E34B62&center=true&vCenter=true&width=650&lines=Security+Researcher;Software+Developer;AI+%26+Systems+Enthusiast;Building+Tools.+Exploring+Systems." />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090909,45:250707,100:8B0000&text=MLAUNCHER&fontColor=FFFFFF&fontSize=65&fontAlignY=38&desc=BUILD%20%7C%20SECURE%20%7C%20INNOVATE&descAlignY=58&animation=fadeIn" width="100%" />
 
 <br/>
 
-<a href="https://github.com/Mlauncher6">
-<img src="https://img.shields.io/badge/GitHub-Mlauncher6-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=650&lines=Security+Engineering;Offensive+%26+Defensive+Security;Systems+Programming;Building+Tools+That+Matter" />
 
-<a href="https://github.com/Mlauncher6?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-8B142B?style=for-the-badge&logo=github"/>
-</a>
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Mlauncher6-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mlauncher6)
+[![Profile](https://img.shields.io/badge/PROFILE-ONLINE-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mlauncher6)
 
 </div>
 
 ---
 
-## `> WHOAMI`
-
-```bash
-$ whoami
-MLAUNCHER
-
-$ cat profile.txt
-
-Programmer and Security Researcher.
-Interested in cybersecurity, systems programming,
-artificial intelligence and software engineering.
-
-Focused on building practical tools,
-exploring system internals and engineering solutions.
-
-$ echo $PHILOSOPHY
-Think Deeply. Code Precisely. Build Fearlessly.
-```
-
-## `> TECH_STACK`
+## `01 / PROJECTS`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,go,c,js,ts,bash&theme=dark" />
+<a href="https://github.com/Mlauncher6/CMLF">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mlauncher6&repo=CMLF&theme=transparent&hide_border=true&title_color=E53935&text_color=C9D1D9&icon_color=E53935" />
+</a>
 
-<br/><br/>
+<a href="https://github.com/Mlauncher6/MLWG">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mlauncher6&repo=MLWG&theme=transparent&hide_border=true&title_color=E53935&text_color=C9D1D9&icon_color=E53935" />
+</a>
+
+</div>
+
+## `02 / TECHNOLOGY STACK`
+
+<div align="center">
+
+### LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,go,js,ts,bash&theme=dark" />
+
+### TOOLS & ENVIRONMENT
 
 <img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,vscode,cmake,mysql,sqlite&theme=dark" />
 
 </div>
 
-## `> FEATURED_PROJECTS`
+## `03 / TECHNICAL DOMAINS`
+
+```text
+┌──────────────────────────────────────────────┐
+│               CORE EXPERTISE                 │
+├──────────────────────────────────────────────┤
+│                                              │
+│  [01]  Cybersecurity & Security Engineering  │
+│  [02]  Network Security & Firewalls          │
+│  [03]  Systems Programming                   │
+│  [04]  Security Automation                   │
+│  [05]  AI-Powered Security Tools             │
+│  [06]  Infrastructure & Linux                │
+│                                              │
+└──────────────────────────────────────────────┘
+```
+
+## `04 / DEVELOPMENT PHILOSOPHY`
 
 <div align="center">
 
-<a href="https://github.com/Mlauncher6/CMLF">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mlauncher6&repo=CMLF&theme=transparent&hide_border=true&title_color=E34B62&icon_color=E34B62"/>
-</a>
-
-<a href="https://github.com/Mlauncher6/MLWG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mlauncher6&repo=MLWG&theme=transparent&hide_border=true&title_color=E34B62&icon_color=E34B62"/>
-</a>
+> **Understand the system.**
+>
+> **Challenge its limits.**
+>
+> **Build something better.**
 
 </div>
 
-## `> AREAS_OF_INTEREST`
-
-| Domain | Focus |
-|:--|:--|
-| Cybersecurity | Security Research & Vulnerability Analysis |
-| Systems Engineering | Low-Level Programming |
-| Artificial Intelligence | LLMs & Intelligent Systems |
-| Networking | Infrastructure & Network Security |
-| Software Engineering | Architecture & Automation |
-
-## `> GITHUB_STATISTICS`
+---
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mlauncher6&show_icons=true&hide_border=true&bg_color=09090D&title_color=E34B62&icon_color=E34B62&text_color=E5E5E5"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mlauncher6&layout=compact&hide_border=true&bg_color=09090D&title_color=E34B62&text_color=E5E5E5"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mlauncher6&theme=dark&hide_border=true&background=09090D&ring=E34B62&fire=E34B62&currStreakLabel=E34B62" width="70%"/>
-
-</div>
-
-## `> CONTRIBUTION_ACTIVITY`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mlauncher6&bg_color=09090D&color=E34B62&line=8B142B&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
-## `> CONNECT`
-
-<div align="center">
-
-<a href="https://github.com/Mlauncher6">
-<img src="https://img.shields.io/badge/GitHub-Mlauncher6-111111?style=for-the-badge&logo=github"/>
-</a>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-8B0000?style=flat-square&logo=terminal&logoColor=white" />
+<img src="https://img.shields.io/badge/MODE-ENGINEERING-171717?style=flat-square&logo=codeforces&logoColor=white" />
 
 <br/><br/>
 
-**Think Deeply. Code Precisely. Build Fearlessly.**
+**MLAUNCHER**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B142B,50:320D18,100:080808&height=110&section=footer" width="100%"/>
+<sub>Independent Development · Security · Innovation</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:250707,100:090909&height=100&section=footer" width="100%" />
 
 </div>
