@@ -1,52 +1,80 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0f&height=190&section=header&text=MLAUNCHER&fontSize=68&fontColor=ffffff&fontAlignY=45&desc=SOFTWARE%20ENGINEERING%20%2F%20CYBERSECURITY&descSize=13&descAlignY=70&descColor=9b777b" />
+<br/>
+
+# MLAUNCHER
+
+**SOFTWARE ENGINEERING · SECURITY · SYSTEMS**
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1200&color=B65B68&center=true&vCenter=true&width=500&lines=Engineering+Beyond+the+Ordinary;Security+%7C+Systems+%7C+Innovation;Turning+Ideas+Into+Real+Projects" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F1EFE9&height=2" width="100%" />
 
-<br/><br/>
+<br/>
 
-[ GitHub ](https://github.com/Mlauncher6)　·　[ Projects ](https://github.com/Mlauncher6?tab=repositories)
+[ GITHUB ](https://github.com/Mlauncher6)　/　[ REPOSITORIES ](https://github.com/Mlauncher6?tab=repositories)
+
+<br/>
 
 </div>
 
-<br/>
+<table>
+<tr>
+<td width="65%" valign="top">
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### CMLF
+### 01 — CMLF
 
 **Customizable MLuncher Firewall**
 
-A stateful firewall with AI-powered threat detection, automatic learning and a terminal dashboard.
+A stateful firewall with AI-powered threat detection, automatic learning and a terminal-based dashboard.
+
+`GO` · `NETWORK SECURITY` · `AI`
+
+[VIEW PROJECT ↗](https://github.com/Mlauncher6/CMLF)
 
 <br/>
 
-`GO` `NETWORK SECURITY` `AI`
+---
 
-[ Explore repository ↗](https://github.com/Mlauncher6/CMLF)
-
-</td>
-<td width="50%" valign="top">
-
-### MLWG
+### 02 — MLWG
 
 **WordPress Guard**
 
 A security-focused project built around WordPress protection and security tooling.
 
+`PYTHON` · `WORDPRESS` · `SECURITY`
+
+[VIEW PROJECT ↗](https://github.com/Mlauncher6/MLWG)
+
+</td>
+<td width="35%" valign="top">
+
+## Index
+
+**01** / Projects
+
+**02** / Technologies
+
+**03** / Domains
+
 <br/>
 
-`PYTHON` `WORDPRESS` `SECURITY`
+---
 
-[ Explore repository ↗](https://github.com/Mlauncher6/MLWG)
+## Focus
+
+Security Engineering
+
+Systems Programming
+
+Network Infrastructure
+
+Automation
+
+AI Security
 
 </td>
 </tr>
@@ -54,38 +82,55 @@ A security-focused project built around WordPress protection and security toolin
 
 <br/>
 
-## Technologies
+## Technology
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,c,python,go,js,ts,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,go,js,ts,bash&theme=light" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,cmake,mysql,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,cmake,mysql,sqlite&theme=light" />
 
 </div>
 
 <br/>
 
-## Areas of interest
+---
 
-<div align="center">
+<table>
+<tr>
+<td width="50%">
 
-`CYBERSECURITY`　 `SYSTEMS PROGRAMMING`
+### ENGINEERING
 
-`NETWORK ENGINEERING`　 `SECURITY AUTOMATION`
+Building software with an emphasis on architecture, performance and reliability.
 
-`AI SECURITY`　 `INFRASTRUCTURE`
+</td>
+<td width="50%">
 
-</div>
+### SECURITY
+
+Understanding systems, identifying weaknesses and developing practical security solutions.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0f&height=85&section=footer&text=BUILD%20WITH%20PURPOSE.&fontSize=17&fontColor=9b777b&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F1EFE9&height=100&text=MAKE%20IT%20WORK.%20MAKE%20IT%20RIGHT.&fontSize=17&fontColor=252525&fontAlignY=50" width="100%" />
 
-<sub>MLAUNCHER · Independent Developer</sub>
+<br/>
+
+**MLAUNCHER**
+
+<sub>INDEPENDENT DEVELOPER · 2026</sub>
+
+<br/><br/>
+
+[GitHub Profile](https://github.com/Mlauncher6)
 
 </div>
