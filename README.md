@@ -1,113 +1,163 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:320D18,100:8B142B&height=220&section=header&text=MLAUNCHER&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=SECURITY%20%7C%20ENGINEERING%20%7C%20INNOVATION&descAlignY=60&descSize=16" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=E34B62&center=true&vCenter=true&width=650&lines=Security+Researcher;Software+Developer;AI+%26+Systems+Enthusiast;Building+Tools.+Exploring+Systems." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:08090D,50:210E17,100:481526&height=200&section=header&text=MLAUNCHER&fontSize=62&fontColor=F5E9EC&fontAlignY=43&desc=CYBERSECURITY%20%2F%20AI%20%2F%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=70&animation=fadeIn" />
 
 <br/>
 
 <a href="https://github.com/Mlauncher6">
-<img src="https://img.shields.io/badge/GitHub-Mlauncher6-111111?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/PROFILE-MLAUNCHER-9D405B?style=flat-square&logo=github&logoColor=white"/>
 </a>
+<img src="https://img.shields.io/badge/STATUS-BUILDING-9D405B?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=Mlauncher6&style=flat-square&color=9D405B&label=VISITORS"/>
 
-<a href="https://github.com/Mlauncher6?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-8B142B?style=for-the-badge&logo=github"/>
-</a>
+<br/><br/>
+
+### SOFTWARE DEVELOPER & SECURITY ENTHUSIAST
+
+*Understanding systems. Building technology. Exploring what's possible.*
 
 </div>
 
 ---
 
-## `> WHOAMI`
+<table>
+<tr>
+<td width="60%" valign="top">
 
-```bash
-$ whoami
-MLAUNCHER
+### ABOUT
 
-$ cat profile.txt
+I'm **MLAUNCHER**, a developer passionate about cybersecurity, artificial intelligence, and software engineering.
 
-Programmer and Security Researcher.
-Interested in cybersecurity, systems programming,
-artificial intelligence and software engineering.
+I build tools, experiment with emerging technologies, explore system architectures, and turn technical ideas into real-world projects.
 
-Focused on building practical tools,
-exploring system internals and engineering solutions.
+My interests go beyond writing code — I enjoy understanding how things work under the hood.
 
-$ echo $PHILOSOPHY
-Think Deeply. Code Precisely. Build Fearlessly.
+</td>
+<td width="40%" valign="top">
+
+### FOCUS
+
+```yaml
+identity: MLAUNCHER
+interests:
+  - Cybersecurity
+  - Artificial Intelligence
+  - OSINT
+  - Software Engineering
+  - Automation
+
+environment:
+  - Linux
+  - Windows
+  - Android
 ```
 
-## `> TECH_STACK`
+</td>
+</tr>
+</table>
+
+### TECHNICAL EXPERTISE
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,go,c,js,ts,bash&theme=dark" />
+**PROGRAMMING**
 
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,vscode,cmake,mysql,sqlite&theme=dark" />
-
-</div>
-
-## `> FEATURED_PROJECTS`
-
-<div align="center">
-
-<a href="https://github.com/Mlauncher6/CMLF">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mlauncher6&repo=CMLF&theme=transparent&hide_border=true&title_color=E34B62&icon_color=E34B62"/>
-</a>
-
-<a href="https://github.com/Mlauncher6/MLWG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mlauncher6&repo=MLWG&theme=transparent&hide_border=true&title_color=E34B62&icon_color=E34B62"/>
-</a>
-
-</div>
-
-## `> AREAS_OF_INTEREST`
-
-| Domain | Focus |
-|:--|:--|
-| Cybersecurity | Security Research & Vulnerability Analysis |
-| Systems Engineering | Low-Level Programming |
-| Artificial Intelligence | LLMs & Intelligent Systems |
-| Networking | Infrastructure & Network Security |
-| Software Engineering | Architecture & Automation |
-
-## `> GITHUB_STATISTICS`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mlauncher6&show_icons=true&hide_border=true&bg_color=09090D&title_color=E34B62&icon_color=E34B62&text_color=E5E5E5"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mlauncher6&layout=compact&hide_border=true&bg_color=09090D&title_color=E34B62&text_color=E5E5E5"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,php,java,bash&theme=dark"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mlauncher6&theme=dark&hide_border=true&background=09090D&ring=E34B62&fire=E34B62&currStreakLabel=E34B62" width="70%"/>
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,nodejs,nextjs,react,tailwind&theme=dark"/>
+
+<br/>
+
+**TOOLS & ENVIRONMENTS**
+
+<img src="https://skillicons.dev/icons?i=linux,debian,docker,git,github,sqlite,postgres,androidstudio&theme=dark"/>
 
 </div>
 
-## `> CONTRIBUTION_ACTIVITY`
+---
+
+### SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / MLOS**
+
+Android security-focused development.
+
+`ANDROID` `C++` `KOTLIN`
+
+</td>
+<td width="50%" valign="top">
+
+**02 / KMCL**
+
+Language models and AI infrastructure.
+
+`PYTHON` `LLM` `AI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 / OSINT PLATFORM**
+
+Open-source intelligence toolkit.
+
+`PYTHON` `OSINT` `CLI`
+
+</td>
+<td width="50%" valign="top">
+
+**04 / MLTRAINER**
+
+Local AI model training utilities.
+
+`PYTHON` `AI` `AUTOMATION`
+
+</td>
+</tr>
+</table>
+
+---
+
+### GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mlauncher6&bg_color=09090D&color=E34B62&line=8B142B&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mlauncher6&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C56A80&icon_color=C56A80&text_color=D8D5D8&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mlauncher6&layout=compact&hide_border=true&bg_color=0D1117&title_color=C56A80&text_color=D8D5D8"/>
+
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mlauncher6&bg_color=0D1117&color=D8D5D8&line=9D405B&point=C56A80&area=true&hide_border=true"/>
 
 </div>
 
-## `> CONNECT`
+---
 
 <div align="center">
+
+### CONNECT
 
 <a href="https://github.com/Mlauncher6">
-<img src="https://img.shields.io/badge/GitHub-Mlauncher6-111111?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-MLAUNCHER-9D405B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Think Deeply. Code Precisely. Build Fearlessly.**
+<sub>Built with curiosity. Driven by engineering.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B142B,50:320D18,100:080808&height=110&section=footer" width="100%"/>
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:481526,50:210E17,100:08090D&height=65&section=footer"/>
 
 </div>
