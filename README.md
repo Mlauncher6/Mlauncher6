@@ -1,163 +1,81 @@
+# MLAUNCHER — Cybersecurity Developer
 
-<div align="center">
+**Go · Python · PHP · Network Security · Linux Firewall · WordPress Security**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:08090D,50:210E17,100:481526&height=200&section=header&text=MLAUNCHER&fontSize=62&fontColor=F5E9EC&fontAlignY=43&desc=CYBERSECURITY%20%2F%20AI%20%2F%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=70&animation=fadeIn" />
-
-<br/>
-
-<a href="https://github.com/Mlauncher6">
-<img src="https://img.shields.io/badge/PROFILE-MLAUNCHER-9D405B?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/STATUS-BUILDING-9D405B?style=flat-square"/>
-<img src="https://komarev.com/ghpvc/?username=Mlauncher6&style=flat-square&color=9D405B&label=VISITORS"/>
-
-<br/><br/>
-
-### SOFTWARE DEVELOPER & SECURITY ENTHUSIAST
-
-*Understanding systems. Building technology. Exploring what's possible.*
-
-</div>
+[GitHub](https://github.com/Mlauncher6) · [X / Twitter](https://x.com/MLUNCHER)
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+## About
 
-### ABOUT
+I'm **MLAUNCHER** (GitHub: **Mlauncher6**), a cybersecurity developer building open-source defensive security tools.
 
-I'm **MLAUNCHER**, a developer passionate about cybersecurity, artificial intelligence, and software engineering.
+My focus is **network security** and **application security**: Linux firewalls, traffic analysis, and centralized WordPress security management. I work mainly in **Go** and **Python**, and I care about tools that are practical, documented, and honest about what they do.
 
-I build tools, experiment with emerging technologies, explore system architectures, and turn technical ideas into real-world projects.
+- Building **[CMLF](https://github.com/Mlauncher6/CMLF)** — a stateful Linux firewall with anomaly detection
+- Building **[MLWG](https://github.com/Mlauncher6/MLWG)** — centralized WordPress security management
+- Interested in **blue team**, **intrusion detection**, **OSINT**, and **security automation**
+- Working on **Linux** with **Go**, **Python**, **PHP**, and **SQLite**
 
-My interests go beyond writing code — I enjoy understanding how things work under the hood.
+## Featured Security Projects
 
-</td>
-<td width="40%" valign="top">
+### [CMLF — Customizable MLuncher Firewall](https://github.com/Mlauncher6/CMLF)
 
-### FOCUS
+A stateful **Linux firewall written in Go** with anomaly detection, automatic blacklisting, and a real-time terminal dashboard.
 
-```yaml
-identity: MLAUNCHER
-interests:
-  - Cybersecurity
-  - Artificial Intelligence
-  - OSINT
-  - Software Engineering
-  - Automation
+- **Threat detection:** port scans, SSH brute-force attempts, and data-exfiltration patterns
+- **Rate limiting:** per-client token-bucket rate limits for web traffic
+- **Learning mode:** builds a traffic profile per client and flags deviations
+- **Live TUI dashboard** (Bubble Tea) plus an **HTTP status API** and **Prometheus-format metrics**
+- **iptables integration**, persistent JSON blacklist, dry-run mode, systemd service support
+- MIT licensed — [English README](https://github.com/Mlauncher6/CMLF#readme) · [راهنمای فارسی](https://github.com/Mlauncher6/CMLF/blob/main/README-fa.md)
 
-environment:
-  - Linux
-  - Windows
-  - Android
-```
+`Go` `golang` `Linux firewall` `stateful firewall` `network security` `intrusion detection` `anomaly detection` `port scan detection` `SSH brute-force protection` `rate limiting` `blue team` `TUI`
 
-</td>
-</tr>
-</table>
+### [MLWG — MLUNCHER WordPress Guard](https://github.com/Mlauncher6/MLWG)
 
-### TECHNICAL EXPERTISE
+A **centralized WordPress security management** system for monitoring and analyzing multiple WordPress installations from one console.
 
-<div align="center">
+- **Python manager** and **PHP connector** installed on each WordPress site
+- **HMAC-SHA256 authenticated** communication with replay protection and automatic heartbeat
+- **Inventory** of plugins, themes, users, WordPress and PHP versions
+- **Security findings**, job center, **audit log**, and a REST status API
+- Minimal credentials: the connector does not store WordPress, database, FTP, or SSH passwords
+- MIT licensed — [English README](https://github.com/Mlauncher6/MLWG#readme) · [راهنمای فارسی](https://github.com/Mlauncher6/MLWG/blob/main/README.fa.md)
 
-**PROGRAMMING**
+`Python` `PHP` `WordPress security` `WordPress plugin` `security monitoring` `blue team` `HMAC-SHA256` `audit log` `self-hosted` `security console`
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,php,java,bash&theme=dark"/>
+## Tech Stack
 
-<br/>
+- **Languages:** Go, Python, PHP
+- **Security & networking:** iptables, gopacket / libpcap, packet analysis, anomaly detection, HMAC authentication
+- **Data & tooling:** SQLite, Git, GitHub, Linux, systemd
+- **Interfaces:** terminal UIs (Bubble Tea), HTTP / REST APIs, Prometheus metrics
 
-**FRAMEWORKS & DEVELOPMENT**
+## Interests
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,nodejs,nextjs,react,tailwind&theme=dark"/>
+Cybersecurity · Network defense (blue team) · Intrusion detection · Open-source security tools · OSINT · Security automation · Linux internals
 
-<br/>
+## Connect
 
-**TOOLS & ENVIRONMENTS**
-
-<img src="https://skillicons.dev/icons?i=linux,debian,docker,git,github,sqlite,postgres,androidstudio&theme=dark"/>
-
-</div>
+- **GitHub:** [@Mlauncher6](https://github.com/Mlauncher6)
+- **X (Twitter):** [@MLUNCHER](https://x.com/MLUNCHER)
 
 ---
 
-### SELECTED PROJECTS
+<details>
+<summary>فارسی</summary>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**MLAUNCHER** توسعه‌دهندهٔ امنیت سایبری؛ سازندهٔ ابزارهای متن‌باز دفاعی با تمرکز روی **امنیت شبکه** و **امنیت وردپرس**.
 
-**01 / MLOS**
+- **[CMLF](https://github.com/Mlauncher6/CMLF)** — فایروال stateful لینوکس با زبان Go: تشخیص اسکن پورت، حملهٔ Brute-force روی SSH و نشت داده، محدودسازی نرخ، حالت یادگیری و داشبورد TUI.
+- **[MLWG](https://github.com/Mlauncher6/MLWG)** — سامانهٔ متمرکز مدیریت امنیت وردپرس با مدیر Python و کانکتور PHP، احراز هویت HMAC-SHA256، گزارش یافته‌های امنیتی و Audit Log.
 
-Android security-focused development.
+مهارت‌ها: Go · Python · PHP · Linux · امنیت شبکه · تشخیص نفوذ · ابزارهای امنیتی متن‌باز
 
-`ANDROID` `C++` `KOTLIN`
+</details>
 
-</td>
-<td width="50%" valign="top">
-
-**02 / KMCL**
-
-Language models and AI infrastructure.
-
-`PYTHON` `LLM` `AI`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 / OSINT PLATFORM**
-
-Open-source intelligence toolkit.
-
-`PYTHON` `OSINT` `CLI`
-
-</td>
-<td width="50%" valign="top">
-
-**04 / MLTRAINER**
-
-Local AI model training utilities.
-
-`PYTHON` `AI` `AUTOMATION`
-
-</td>
-</tr>
-</table>
-
----
-
-### GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mlauncher6&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C56A80&icon_color=C56A80&text_color=D8D5D8&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mlauncher6&layout=compact&hide_border=true&bg_color=0D1117&title_color=C56A80&text_color=D8D5D8"/>
-
-<br/><br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mlauncher6&bg_color=0D1117&color=D8D5D8&line=9D405B&point=C56A80&area=true&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-### CONNECT
-
-<a href="https://github.com/Mlauncher6">
-<img src="https://img.shields.io/badge/GITHUB-MLAUNCHER-9D405B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<sub>Built with curiosity. Driven by engineering.</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:481526,50:210E17,100:08090D&height=65&section=footer"/>
-
-</div>
+<!--
+اگر خواستی سربرگ تصویری قبلی را برگردانی، حتماً برایش alt متنی بگذار
+(مثلاً: alt="MLAUNCHER — Cybersecurity Developer") تا متن جایگزین تصویر هم خوانده شود.
+-->
